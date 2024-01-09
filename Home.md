@@ -1,3 +1,5 @@
 Welcome to the WebhookPracticeAzure wiki!
 
 Here there will be a couple pages for testing whether Azure Functions will respond to webhooks set up on Github
+
+Test edit
